@@ -20,6 +20,8 @@ We want to make via ferrata information more accessible, organised, and useful f
 
 The ClimbPath application is proprietary software. This GitHub organisation may publish selected open datasets, utilities, and resources separately. Each repository defines its own scope and licence, so check its `README` and `LICENSE` before using its contents.
 
+- **GPXM** — our compact binary container format for GPX files, cutting route storage size by up to 99% with libraries for PHP, JavaScript, Python, Dart, Go, and Rust.
+
 ## Explore ClimbPath
 
 - Website: https://climbpath.eu
